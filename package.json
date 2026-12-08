@@ -15,7 +15,7 @@
     "@inversifyjs/binding-decorators": "3.0.2",
     "@inversifyjs/http-core": "5.10.2",
     "@inversifyjs/http-express": "5.10.1",
-    "@inversifyjs/logger": "2.0.1",
+    "@inversifyjs/logger": "2.0.2",
     "axios": "1.22.0",
     "config": "5.0.1",
     "domurl": "2.3.4",
